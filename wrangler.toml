@@ -1,0 +1,11 @@
+name       = "otp-proxy"
+main       = "worker.js"
+compatibility_date = "2024-01-01"
+
+# Secrets are NOT stored here — set them via:
+#   wrangler secret put NOTIFY_USER_ID
+#   wrangler secret put NOTIFY_API_KEY
+#   wrangler secret put NOTIFY_SERVICE_ID
+#
+# Or set them in the Cloudflare Dashboard:
+#   Workers & Pages → otp-proxy → Settings → Variables → Secrets
